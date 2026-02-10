@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/06 12:51:48 by jocalder          #+#    #+#             */
-/*   Updated: 2026/02/06 12:54:57 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/02/09 11:01:46 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 
 int main()
 {
-    std::cout << "========== SUBJECT TEST ==========" << std::endl;
+    std::cout << "SUBJECT TEST" << std::endl;
 
     const Animal* j = new Dog();
     const Animal* i = new Cat();
@@ -24,7 +24,7 @@ int main()
     delete j;
     delete i;
 
-    std::cout << "\n========== ARRAY TEST ==========" << std::endl;
+    std::cout << "\nARRAY TEST" << std::endl;
 
     const int size = 6;
     Animal* animals[size];
@@ -40,7 +40,7 @@ int main()
     for (int i = 0; i < size; i++)
         delete animals[i];
 
-    std::cout << "\n========== DEEP COPY TEST ==========" << std::endl;
+    std::cout << "\nDEEP COPY TEST" << std::endl;
 
     Dog original;
     original.getBrain()->setIdea(0, "I want a bone");

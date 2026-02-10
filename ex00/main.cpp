@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/06 11:12:07 by jocalder          #+#    #+#             */
-/*   Updated: 2026/02/06 11:31:31 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/02/09 11:04:36 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 
 int main()
 {
-    std::cout << "========== SUBJECT TEST ==========" << std::endl;
+    std::cout << "SUBJECT TEST" << std::endl;
 
     const Animal* meta = new Animal();
     const Animal* j = new Dog();
@@ -35,7 +35,7 @@ int main()
     delete j;
     delete i;
 
-    std::cout << "\n========== DIRECT OBJECTS ==========" << std::endl;
+    std::cout << "\nDIRECT OBJECTS" << std::endl;
 
     Dog dog;
     Cat cat;
@@ -43,7 +43,7 @@ int main()
     dog.makeSound();
     cat.makeSound();
 
-    std::cout << "\n========== COPY & ASSIGNMENT ==========" << std::endl;
+    std::cout << "\nCOPY & ASSIGNMENT" << std::endl;
 
     Dog dog2(dog);
     Cat cat2;
@@ -52,7 +52,7 @@ int main()
     dog2.makeSound();
     cat2.makeSound();
 
-    std::cout << "\n========== POLYMORPHISM ARRAY ==========" << std::endl;
+    std::cout << "\nPOLYMORPHISM ARRAY" << std::endl;
 
     const Animal* animals[4];
     animals[0] = new Dog();
@@ -66,14 +66,11 @@ int main()
     for (int i = 0; i < 4; i++)
         delete animals[i];
 
-    std::cout << "\n========== WRONG POLYMORPHISM ==========" << std::endl;
+    std::cout << "\nWRONG POLYMORPHISM" << std::endl;
 
     const WrongAnimal* wrong = new WrongCat();
     std::cout << wrong->getType() << std::endl;
     wrong->makeSound();
-
     delete wrong;
-
-    std::cout << "\n========== END OF TESTS ==========" << std::endl;
     return 0;
 }
