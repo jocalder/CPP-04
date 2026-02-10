@@ -4,7 +4,8 @@ C++		=		c++
 
 FLAGS	=		-Wall -Werror -Wextra -std=c++98
 
-SRCS	=		\
+SRCS	=		AMateria.cpp Character.cpp Cure.cpp Ice.cpp MateriaSource.cpp \
+				ICharacter.cpp main.cpp \
 
 OBJS	=		$(SRCS:.cpp=.o)
 
